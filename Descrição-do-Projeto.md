@@ -1,8 +1,8 @@
-🎥 Vídeo de Apresentação
+Vídeo de Apresentação
 https://youtu.be/meu-video
 
 Tema do Sistema
-O Celie é um aplicativo pensado para mulheres que enfrentam situações de violência doméstica, oferecendo funcionalidades que aumentam a sensação de segurança e facilitam a comunicação rápida com contatos de confiança. O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em situação de vulnerabilidade, buscando unir tecnologia, empatia e prevenção.
+Celie é um aplicativo pensado para mulheres que enfrentam situações de violência doméstica, oferecendo funcionalidades que aumentam a sensação de segurança e facilitam a comunicação rápida com contatos de confiança. O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em situação de vulnerabilidade, buscando unir tecnologia, empatia e prevenção.
 
 Descrição do Sistema
 O sistema permite que a usuária:
@@ -41,16 +41,16 @@ Sirva como ferramenta de apoio emocional e prático em momentos de crise.
 Requisitos Técnicos
 O desenvolvimento do Celie será realizado utilizando as seguintes tecnologias:
 
-✅ Docker e Docker Compose
+Docker e Docker Compose
 
-✅ PHP e PHPUnit
+PHP (com PHPUnit para testes unitários)
 
-✅ Tailwind CSS
+Tailwind CSS
 
-✅ MySQL
+MySQL
 
-✅ JavaScript com AJAX
+JavaScript com AJAX
 
-✅ Codeception para testes de aceitação
+Codeception (para testes de aceitação)
 
-✅ API de Mapa (OpenStreetMap ou Google Maps API)
+API de Mapa (OpenStreetMap ou Google Maps API)
