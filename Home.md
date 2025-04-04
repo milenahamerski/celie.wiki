@@ -2,6 +2,7 @@ Bem-vinda!
 Celie é um aplicativo pensado para apoiar mulheres em situação de vulnerabilidade, oferecendo um canal seguro para envio de alertas de emergência, compartilhamento de localização com contatos confiáveis e acesso a recursos de segurança.
 
 🔎 Saiba mais:
+
 [Descrição](https://github.com/milenahamerski/celie/wiki/_new#)
 
 [Diagramas de Atividades](https://github.com/milenahamerski/celie/wiki/_new#)
