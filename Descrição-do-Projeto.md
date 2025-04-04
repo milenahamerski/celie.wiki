@@ -1,56 +1,61 @@
 Vídeo de Apresentação
 https://youtu.be/meu-video
 
-Tema do Sistema
-> Celie é um aplicativo pensado para mulheres que enfrentam situações de violência doméstica, oferecendo funcionalidades que aumentam a sensação de segurança e facilitam a comunicação rápida com contatos de confiança. O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em situação de vulnerabilidade, buscando unir tecnologia, empatia e prevenção.
+# Tema do Sistema
+> ### Celie é um aplicativo pensado para mulheres que enfrentam situações de violência doméstica, oferecendo funcionalidades que aumentam a sensação de segurança e facilitam a comunicação rápida com contatos de confiança. O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em situação de vulnerabilidade, buscando unir tecnologia, empatia e prevenção.
 
-Descrição do Sistema
-> O sistema permite que a usuária:
+## Descrição do Sistema
 
-* > Cadastre contatos de emergência;
+***
+##  O sistema permite que a usuária:
 
-* > Ative um botão SOS, que envia um alerta para os contatos registrados;
+### *  Cadastre contatos de emergência;
 
-* > Envie localização em tempo real para contatos de confiança;
+### *  Ative um botão SOS, que envia um alerta para os contatos registrados;
 
-* > Notifique contatos via WhatsApp de forma automática;
+### *  Envie localização em tempo real para contatos de confiança;
 
-* > Acesse dicas de segurança digital, como formas de proteger o próprio celular;
+### *  Notifique contatos via WhatsApp de forma automática;
 
-* > Tenha uma interface discreta e segura, pensada para não chamar atenção em situações delicadas.
+### *  Acesse dicas de segurança digital, como formas de proteger o próprio celular;
 
-> Além disso, o sistema inclui:
+### *  Tenha uma interface discreta e segura, pensada para não chamar atenção em situações delicadas.
 
-* > Área Administrativa para controle dos cadastros e funcionalidades;
+###    Além disso, o sistema inclui:
 
-* > Área Restrita para Usuárias, com acesso seguro via autenticação.
+### *  Área Administrativa para controle dos cadastros e funcionalidades;
 
-Impacto Esperado
-> O objetivo do Celie é oferecer uma rede de apoio digital segura, com funcionalidades que podem ser acionadas de forma rápida e discreta. > > Espera-se que o sistema:
+### *  Área Restrita para Usuárias, com acesso seguro via autenticação.
 
-* > Reduza o tempo de resposta em situações de risco;
+***
 
-* > Ajude mulheres a se sentirem mais seguras e amparadas;
+## Impacto Esperado
+## O objetivo do Celie é oferecer uma rede de apoio digital segura, com funcionalidades que podem ser acionadas de forma rápida e discreta. 
+## Espera-se que o sistema:
 
-* > Crie rotas mais seguras por meio da geolocalização;
+### * Reduza o tempo de resposta em situações de risco;
 
-* > Incentive o uso da tecnologia como forma de proteção e prevenção;
+### * Ajude mulheres a se sentirem mais seguras e amparadas;
 
-* > Sirva como ferramenta de apoio emocional e prático em momentos de crise.
+### * > Crie rotas mais seguras por meio da geolocalização;
 
-> Requisitos Técnicos
-> O desenvolvimento do Celie será realizado utilizando as seguintes tecnologias:
+### * > Incentive o uso da tecnologia como forma de proteção e prevenção;
 
-* > Docker e Docker Compose
+### * > Sirva como ferramenta de apoio emocional e prático em momentos de crise.
 
-* > PHP (com PHPUnit para testes unitários)
+## Requisitos Técnicos
+## O desenvolvimento do Celie será realizado utilizando as seguintes tecnologias:
 
-* > Tailwind CSS
+### *  Docker e Docker Compose
 
-* > MySQL
+### *  PHP (com PHPUnit para testes unitários)
 
-* > JavaScript com AJAX
+### *  Tailwind CSS
 
-* > Codeception (para testes de aceitação)
+### *  MySQL
 
-* > API de Mapa (OpenStreetMap ou Google Maps API)
+### *  JavaScript com AJAX
+
+### *  Codeception (para testes de aceitação)
+
+### *  API de Mapa (OpenStreetMap ou Google Maps API)
