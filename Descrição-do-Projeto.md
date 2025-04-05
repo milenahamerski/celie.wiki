@@ -10,6 +10,9 @@
 **Celie** é um aplicativo pensado para mulheres que enfrentam situações de violência doméstica, oferecendo funcionalidades que aumentam a sensação de segurança e facilitam a comunicação rápida com contatos de confiança.  
 O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em situação de vulnerabilidade, buscando unir tecnologia, empatia e prevenção.
 
+O nome **Celie** é uma homenagem à protagonista do livro *A Cor Púrpura*, de Alice Walker — uma mulher que, apesar da dor e da violência, encontrou caminhos de superação, sororidade e reconstrução da própria identidade. Assim como Celie, o aplicativo simboliza resistência, cuidado e apoio entre mulheres.
+
+
 ---
 
 ## Funcionalidades do Sistema
