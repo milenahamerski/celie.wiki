@@ -32,7 +32,6 @@ Acessível apenas a usuários com perfil de administrador:
 - Visualizar e administrar os contatos de emergência cadastrados;
 - Acompanhar logs de uso do botão SOS (ex: quantidade de alertas enviados);
 - Gerenciar e atualizar conteúdos informativos (ex: dicas de segurança);
-- Cadastrar e editar locais de apoio mapeados (ex: delegacias, hospitais).
 
 ---
 
