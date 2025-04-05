@@ -1,7 +1,7 @@
 # Celie
 
 ### Vídeo de Apresentação  
-[https://youtu.be/meu-video](https://youtu.be/meu-video)
+[https://youtu.be/celie](https://youtu.be/celie)
 
 ---
 
@@ -12,21 +12,39 @@ O projeto nasceu da preocupação com o bem-estar e a proteção de mulheres em 
 
 ---
 
-## Descrição do Sistema
+## Funcionalidades do Sistema
 
-O sistema oferece funcionalidades que permitem à usuária:
+### Área Comum 
+Funcionalidades acessíveis a qualquer pessoa, sem necessidade de autenticação:
 
-- Cadastrar contatos de emergência;
-- Ativar um botão SOS, que envia um alerta aos contatos registrados;
-- Enviar localização em tempo real para contatos de confiança;
-- Notificar contatos via WhatsApp de forma automática;
-- Acessar dicas de segurança digital, como proteger o próprio celular;
-- Navegar por uma interface discreta e segura, pensada para situações delicadas.
+- Acessar dicas de segurança digital (ex: como proteger o celular de monitoramentos);
+- Consultar ONGs, centros de apoio e links úteis para mulheres em situação de violência;
+- Acessar informações sobre o funcionamento do botão SOS e da localização;
+- Visualizar orientações discretas de uso seguro do aplicativo;
+- Interface pensada para não levantar suspeitas (design discreto e intuitivo).
 
-**Outros recursos do sistema:**
+---
 
-- Área Administrativa para gerenciamento de cadastros e funcionalidades;
-- Área Restrita para Usuárias, com acesso seguro por autenticação.
+### Área Administrativa
+Acessível apenas a usuários com perfil de administrador:
+
+- Gerenciar cadastros de usuárias;
+- Visualizar e administrar os contatos de emergência cadastrados;
+- Acompanhar logs de uso do botão SOS (ex: quantidade de alertas enviados);
+- Gerenciar e atualizar conteúdos informativos (ex: dicas de segurança);
+- Cadastrar e editar locais de apoio mapeados (ex: delegacias, hospitais).
+
+---
+
+### Área da Usuária 
+Acessível às usuárias autenticadas no sistema:
+
+- Cadastrar e gerenciar contatos de emergência;
+- Ativar botão SOS para enviar alertas e localização em tempo real;
+- Enviar mensagens automáticas via WhatsApp para os contatos de emergência;
+- Compartilhar a própria localização com os contatos de confiança;
+- Acessar dicas e conteúdos de segurança digital;
+- Editar informações pessoais e preferências de contato.
 
 ---
 
@@ -37,8 +55,6 @@ Espera-se que o sistema:
 
 - Reduza o tempo de resposta em situações de risco;
 - Ajude mulheres a se sentirem mais seguras e amparadas;
-- Crie rotas mais seguras por meio da geolocalização;
-- Incentive o uso da tecnologia como forma de proteção e prevenção;
 - Sirva como uma ferramenta de apoio emocional e prático em momentos de crise.
 
 ---
