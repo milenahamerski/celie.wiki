@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td align="center">
-      <img src="LINK-DA-SUA-FOTO" width="150px" style="border-radius: 50%;"><br><br>
+      <img src="https://avatars.githubusercontent.com/u/103902458?s=400&u=1810d139fea370972c7e74d6c045f13a5e67aaa0&v=4" width="150px" style="border-radius: 50%;"><br><br>
       <strong>Milena Hamerski</strong><br>
       Curso: Tecnologia em Sistemas para Internet - UTFPR Guarapuava<br>
       Disciplina: Desenvolvimento de Aplicações Backend
