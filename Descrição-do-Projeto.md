@@ -54,3 +54,5 @@ O desenvolvimento do **Celie** será realizado com as seguintes tecnologias:
 - JavaScript com AJAX  
 - Codeception (para testes de aceitação)  
 - API de Mapa (OpenStreetMap ou Google Maps API)
+- Evolution API (ou similar) para envio automático de mensagens via **WhatsApp**, integrado ao botão SOS
+
