@@ -1,7 +1,7 @@
 # Celie
 
 ### Vídeo de Apresentação  
-[https://youtu.be/celie](https://youtu.be/celie)
+[https://youtu.be/celie](https://youtu.be/S32oQNLjmCI)
 
 ---
 
