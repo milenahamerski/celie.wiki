@@ -13,7 +13,7 @@ O **Celie** se concentra em funcionalidades essenciais voltadas à proteção e 
 
 ---
 
-### Cadastro de Contatos de Emergência
+### Fluxo de Cadastro de Contatos de Emergência - Área Usuária
 
 Representa o processo em que a usuária acessa o sistema, insere dados de um contato de confiança e salva o contato para uso futuro em situações de risco.
 
@@ -21,7 +21,7 @@ Representa o processo em que a usuária acessa o sistema, insere dados de um con
 
 ---
 
-### Chamada SOS
+### Fluxo de Acionamento do Botão SOS - Área Usuária
 
 Este diagrama detalha o fluxo de acionamento do botão SOS: desde a ação da usuária até o envio de mensagens de emergência e localização em tempo real para seus contatos cadastrados.
 
