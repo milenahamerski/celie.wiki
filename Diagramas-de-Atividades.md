@@ -1,5 +1,3 @@
-# Diagramas de Fluxo - Celie
-
 ## Vídeo de Apresentação
 [https://youtu.be/celie-diagrama](https://youtu.be/q6t_Tp3mdMw)
 
