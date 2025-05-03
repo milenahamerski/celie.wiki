@@ -7,7 +7,7 @@ Celie é um aplicativo pensado para apoiar mulheres em situação de vulnerabili
 
 [Diagramas de Atividades](https://github.com/milenahamerski/celie/wiki/Diagramas-de-Atividades)
 
-[Modelo do Banco de Dados](https://github.com/milenahamerski/celie/wiki/_new#)
+[Modelo do Banco de Dados](https://github.com/milenahamerski/celie/wiki/Modelo-do-Banco-de-Dados)
 
 [Autenticação e Área Restrita](https://github.com/milenahamerski/celie/wiki/_new#)
 
