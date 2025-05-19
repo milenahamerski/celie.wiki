@@ -32,16 +32,17 @@ Para facilitar os testes, foi criado um *populate* com dois usuários: administr
 ./run db:populate
 
 ### Dados de Login - Admin
-```
+```bash
 Email: admin1@example.com
-```
-```
+
+```bash
 Senha: 123456
-```
+
+```bash
 ### Dados de Login - Member
-```
+
+```bash
 Email: user1@example.com
-```
-```
+
+```bash
 Senha: 123456
-```
