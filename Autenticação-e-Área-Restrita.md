@@ -20,6 +20,7 @@ Este módulo trata da autenticação de usuários na aplicação **Celie**, incl
 - [Login e testes de membro e admin](https://github.com/milenahamerski/celie/pull/9)  
 - [Autenticação de membro e admin](https://github.com/milenahamerski/celie/pull/10)
 - [Estilizacao de layout](https://github.com/milenahamerski/celie/pull/11)
+- [Testes no Browser](https://github.com/milenahamerski/celie/pull/13)
 ---
 
 ## Dados de Usuários
@@ -47,4 +48,11 @@ Email: user1@example.com
 ```
 ```bash
 Senha: 123456
+```
+
+### Testes
+```bash
+./run test
+./run phpcs
+./run test:browser
 ```
