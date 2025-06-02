@@ -11,7 +11,7 @@ Celie é um aplicativo pensado para apoiar mulheres em situação de vulnerabili
 
 [Autenticação e Área Restrita](https://github.com/milenahamerski/celie/wiki/Autenticação-e-Área-Restrita)
 
-[CRUD Contatos de Emergência](https://github.com/milenahamerski/celie/wiki/_new#)
+[CRUD Contatos de Emergência](https://github.com/milenahamerski/celie/wiki/CRUD-Contatos-de-Emergência)
 
 [Relação 1xN](https://github.com/milenahamerski/celie/wiki/_new#)
 
