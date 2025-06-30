@@ -15,6 +15,11 @@ Esta funcionalidade permite que usuárias do sistema alterem sua foto de perfil,
 - Testes automatizados com Codeception
 
 ---
+### PRs da Entrega  
+- [Upload Imagem](https://github.com/milenahamerski/celie/pull/26)  
+- [Upload Imagem - Testes](https://github.com/milenahamerski/celie/pull/28)
+
+---
 
 ## Dados de Usuário
 
