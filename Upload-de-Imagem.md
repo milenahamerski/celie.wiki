@@ -23,7 +23,7 @@ Para criar usuários de teste, execute os comandos abaixo:
 ```bash
 ./run db:reset
 ./run db:populate
-
+```
 ### Dados de Login - Admin
 
 ```bash
